@@ -1,12 +1,10 @@
 <script>
 	import '../app.css';
 	import { theme } from '#lib/stores/theme.js';
-	import { initPlausible } from '#lib/utils/plausible.ts';
 	import { onMount } from 'svelte';
 
 	onMount(() => {
 		theme.init();
-		initPlausible();
 	});
 </script>
 
