@@ -111,9 +111,3 @@ temp/
 *.njsproj
 *.sln
 *.sw?
-
-# Generated files
-project-report.md
-
-# Deno cache
-.deno/

@@ -16,7 +16,10 @@
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"lint": "prettier --check . && eslint .",
-		"format": "prettier --write ."
+		"format": "prettier --write .",
+		"verify": "npm run lint && npm run check",
+		"clean": "rm -rf build .svelte-kit",
+		"deploy": "./deploy-to-gh-pages.sh"
 	},
 	"dependencies": {
 		"@plausible-analytics/tracker": "^0.4.6"
